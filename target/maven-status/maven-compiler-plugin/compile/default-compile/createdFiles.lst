@@ -1,0 +1,8 @@
+ups\edu\entities\Categoria.class
+ups\edu\controllers\CategoriaJpaController.class
+ups\edu\controllers\exceptions\NonexistentEntityException.class
+ups\edu\main\Main.class
+ups\edu\controllers\exceptions\PreexistingEntityException.class
+ups\edu\entities\Producto.class
+ups\edu\controllers\exceptions\IllegalOrphanException.class
+ups\edu\controllers\ProductoJpaController.class
